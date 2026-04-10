@@ -1,82 +1,69 @@
 # Nemosyne Wiki
 
-Welcome to the comprehensive documentation for **Nemosyne** - VR Artefacts for Real-World Data.
+Welcome to the Nemosyne VR Data Visualization Framework Wiki!
 
-## Quick Navigation
+## 🚀 Quick Links
 
-### Getting Started
-- [Installation Guide](Getting-Started/Installation.md)
-- [Quick Start Tutorial](Getting-Started/Quick-Start.md)
-- [Your First Artefact](Getting-Started/Your-First-Artefact.md)
-- [Hello World Example](../examples/hello-world/README.md)
+- **[Getting Started](Getting-Started)** - Your first visualization in 5 minutes
+- **[Architecture](Architecture)** - System design and data flow
+- **[API Reference](API-Reference)** - Complete component documentation
+- **[Physics Guide](Physics-Guide)** - Ammo.js integration
+- **[Examples](Examples)** - Live demos and code samples
+- **[FAQ](FAQ)** - Common questions and troubleshooting
 
-### API Reference
-- [Core API](API-Reference/Core-API.md)
-- [Layouts](API-Reference/Layouts.md)
-- [Transforms](API-Reference/Transforms.md)
-- [Behaviours](API-Reference/Behaviours.md)
+## 📚 Documentation Sections
 
-### Advanced Topics
-- [Custom Components](Advanced/Custom-Components.md)
-- [WebSocket Integration](Advanced/WebSocket-Guide.md)
-- [Performance Optimization](Advanced/Performance.md)
-- [Multiplayer](Advanced/Multiplayer.md)
+### For Beginners
+1. [Installation](Installation) - Setup your environment
+2. [Hello VR World](Hello-VR-World) - First visualization
+3. [Basic Concepts](Basic-Concepts) - Data topology, layouts, transforms
 
-### Thematic Content
-- [Hyperion Cantos](Thematic/Hyperion-Cantos.md)
-- [Sci-Fi Inspirations](Thematic/Sci-Fi-Inspirations.md)
-- [Datumplane Concept](Thematic/Datumplane.md)
+### For Developers
+1. [Architecture Overview](Architecture-Overview) - How Nemosyne works
+2. [Component Development](Component-Development) - Create custom artefacts
+3. [Physics Integration](Physics-Integration) - Ammo.js for realistic dynamics
+4. [Performance Optimization](Performance-Optimization) - 10k+ nodes at 60fps
 
-## What is Nemosyne?
+### For Data Scientists
+1. [Data Formats](Data-Formats) - JSON, CSV, WebSocket streaming
+2. [Transform DSL](Transform-DSL) - Map data to visual properties
+3. [Layout Algorithms](Layout-Algorithms) - Choose the right layout
+4. [Case Studies](Case-Studies) - Real-world examples
 
-Nemosyne is a Web-Native VR framework for creating interactive data visualizations in three dimensions. Built on A-Frame, it transforms complex datasets into spatial experiences.
+## 🎨 Component Gallery
 
-### Key Features
-- **Artefact-Based:** Represent data as interactive 3D objects
-- **Declarative:** Define scenes with simple JSON
-- **Real-Time:** WebSocket and live data support
-- **VR-First:** Spatial computing as default context
-- **Cross-Platform:** Desktop, mobile, and VR headsets
+### Core Artefacts
+- [Crystal](Crystal) - Scalar data visualization
+- [Sphere](Sphere) - Point data in 3D space
+- [Node](Node) - Network nodes with connections
+- [Pillar](Pillar) - Vertical comparisons
+- [Ring](Ring) - Cyclical data
 
-## Core Concepts
+### Advanced Visualizations
+- [Timeline Spiral](Timeline-Spiral) - Temporal navigation
+- [Graph Force](Graph-Force) - Network topology
+- [Geo Globe](Geo-Globe) - Geographic data
+- [Tree Hierarchical](Tree-Hierarchical) - Hierarchies
+- [Crystal Field](Crystal-Field) - Volumetric data
 
-### Artefacts
-The fundamental unit of visualization. An artefact represents a data entity in 3D space.
+### Themed Components
+- [Hyperion Collection](Hyperion-Collection) - Hyperion Cantos themed
 
-### The Datumplane
-A virtual dataspace for information manipulation, inspired by the Hyperion Cantos.
+## 🛠️ Development
 
-### Layouts
-Algorithms for positioning data in 3D space (grid, radial, force-directed, etc.).
+- [Contributing Guidelines](Contributing-Guidelines)
+- [Code Style](Code-Style)
+- [Testing](Testing)
+- [Release Process](Release-Process)
 
-### Transforms
-Data-to-visual mappings (scale, colour, position based on values).
+## 🔗 Resources
 
-### Behaviours
-Interaction patterns (hover, click, animations).
-
-## Examples
-
-See the [Examples Gallery](../examples/) for working demonstrations:
-- [Industrial IoT](../examples/industrial-iot/)
-- [Financial Markets](../examples/financial-markets/)
-- [Scientific Research](../examples/scientific-research/)
-- [Medical Imaging](../examples/medical-imaging/)
-- [Smart Cities](../examples/smart-cities/)
-- [Solar System](../examples/education-solar/)
-
-## Getting Help
-
-- [GitHub Issues](../../issues) - Bug reports
-- [GitHub Discussions](../../discussions) - Questions
-- [Discord](https://discord.gg/nemosyne) - Community chat
-- [Email](mailto:hello@nemosyne.world) - Direct contact
-
-## License
-
-MIT License - See [LICENSE](../LICENSE)
+- [GitHub Repository](https://github.com/TsatsuAmable/nemosyne)
+- [NPM Package](https://www.npmjs.com/package/nemosyne)
+- [Interactive Docs](https://nemosyne.dev)
+- [Discord Community](https://discord.gg/nemosyne)
 
 ---
 
-**Version:** 0.2.0  
-**Last Updated:** 2026-04-09
+**Last Updated:** 2026-04-10  
+**Version:** 0.2.0
