@@ -28,3 +28,4 @@ Each ADR contains:
 - [ADR-0002: Runtime-local handles and durable identity](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0002-runtime-local-handles-and-durable-identity.md)
 - [ADR-0003: Production-path evidence](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0003-production-path-evidence.md)
 - [ADR-0004: Executable configuration is authoritative for machine facts](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0004-executable-configuration-authority.md)
+- [ADR-0005: Production persistence authorities](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0005-production-persistence-authorities.md)
