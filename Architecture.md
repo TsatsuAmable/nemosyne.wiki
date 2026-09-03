@@ -1,0 +1,116 @@
+> **Generated reference.** This page is published automatically from the version-controlled repository.
+> Canonical source: [`docs/ARCHITECTURE.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/ARCHITECTURE.md). Do not edit this wiki page directly.
+# Nemosyne architecture
+
+**Status:** current technical reference
+**Updated:** 24 August 2026
+**Governing specification:** [Nemosyne Definitive Vision and Roadmap V3](Vision-and-Roadmap)
+
+## Authority model
+
+Nemosyne is an investigation system, not a scene graph with analytical helpers. Each kind of truth
+has one owner:
+
+| Concern                                                | Authority                                      | Must not do                                             |
+| ------------------------------------------------------ | ---------------------------------------------- | ------------------------------------------------------- |
+| Analytical facts, identity and N-dependent computation | Rust/WASM kernel in `wasm/`                    | Fall back to JavaScript calculations                    |
+| Investigation meaning and provenance                   | Investigation domain under `src/atlas/domain/` | Depend on Three.js, WebXR or transport state            |
+| Application orchestration                              | `AtlasCore` and coordinators                   | Invent analytical facts                                 |
+| Representation reasoning                               | Moneta under `src/moneta/`                     | Traverse raw full datasets or bypass hard constraints   |
+| Spatial/desktop embodiment                             | three.js runtime under `src/vr/` and `src/ui/` | Become a semantic or analytical authority               |
+| Persistence and replay                                 | `src/session/`                                 | Accept model, evidence or identity drift silently       |
+| Study treatment                                        | `src/study/`                                   | Leak instrumentation across frozen treatment boundaries |
+| Collaboration                                          | `src/network/`                                 | Mutate domain state outside attributable commands       |
+
+The governed runtime chain is:
+
+```text
+typed input
+  → RuntimeBridge handle
+  → Rust-owned canonical identity and DatasetStructureProfile
+  → validated compact DatasetEvidence
+  → bounded Moneta RepresentationDecision or NIL
+  → SpatialStrategy embodiment in desktop/WebXR
+  → Observation/Finding/Discovery provenance
+  → .nemosyne package and clean-room replay
+```
+
+If the kernel is unavailable or unready, the system enters `KernelUnavailable`. Capability flags are
+telemetry, never permission to route analytical work elsewhere.
+
+## Runtime composition
+
+`src/main.ts` constructs `World`, the application composition root. `World` coordinates these main
+owners:
+
+- `Engine`: renderer, camera rig, update loop, WebXR lifecycle and shared input router;
+- `RuntimeBridge`: typed ABI over Rust dataset handles and compact outputs;
+- `AtlasCore`: investigation-oriented orchestration and kernel evidence access;
+- Moneta representation modules: evidence validation, feasibility, bounded ranking, abstention,
+  sensitivity and model provenance;
+- `WorldUIManager`, input and renderer coordinators: presentation and interaction lifecycles;
+- `NemosyneSession` and replay: portable logical state and integrity verification;
+- study, telemetry and collaboration services: observational envelopes around the same product state.
+
+`World.ts` remains an oversized composition root. Its planned split must follow lifecycle and
+authority seams; moving methods into arbitrary files would not reduce coupling.
+
+## Rust/WASM boundary
+
+The crate in `wasm/` uses integer handles and `(ptr, len)` transfers. Large datasets remain in
+Rust-owned columnar storage. TypeScript may borrow typed views or receive compact evidence and render
+buffers; it may not reconstruct a shadow row-major analytical store for normal representation
+reasoning.
+
+Data-derived layouts are Rust-owned. TypeScript layouts may exist only for presentation-only geometry
+whose coordinates do not assert facts about data.
+
+## Representation boundary
+
+Moneta consumes `DatasetEvidence`, investigator semantics and explicit model artifacts. Bootstrap
+hard constraints execute before optional learned re-ranking. Every decision records its fitness model
+version and artifact hash where applicable. When no candidate is feasible, Moneta emits a typed NIL
+outcome rather than fabricating a recommendation.
+
+`src/draco/` is a deliberate compatibility facade. Production imports must resolve directly through
+`src/moneta/`. The Rust ABI retains some `draco_*` export names for compatibility; names do not confer
+independent authority.
+
+## Investigation and persistence
+
+Investigation state records analytical operations, observations, findings, annotations, decisions,
+discoveries and evidence links. `.nemosyne` is a bounded ZIP package containing the manifest,
+dataset, command log and optional representation/discovery/NIL provenance. Import validates paths,
+schema, entry count, compressed size, streaming decompression budgets and declared provenance before
+replay.
+
+## Embodiment and input
+
+Desktop, controller and hand input converge through shared semantic dispatch. The analyst anchor
+provides a stable frame for body-relative UI; data artefacts remain world-relative where appropriate.
+Panels and the HandWheel are views over application state. Their visibility, focus and feedback must
+not own command availability or domain meaning.
+
+Source row count is decoupled from rendered primitive count through reduction, LOD and instancing.
+Physical Quest performance remains an empirical gate.
+
+## Verification layers
+
+| Layer                                | Responsibility                                                 |
+| ------------------------------------ | -------------------------------------------------------------- |
+| Rust unit/property/metamorphic tests | Analytical correctness, determinism and invariants             |
+| Fast Node tests                      | Pure contracts and architecture guards                         |
+| UI/integration tests                 | Orchestration and presentation behaviour                       |
+| Explicit WASM tests                  | ABI, evidence and provenance seams                             |
+| Playwright smoke/journeys            | Real production bundle and visible browser workflows           |
+| Physical-device qualification        | WebXR cadence, memory, thermals, input and sustained usability |
+
+The required PR gate is typecheck → lint → coverage → production build, plus Rust tests and Chromium
+smoke. Scale-sensitive changes also run the relevant benchmark evidence workflow.
+
+## Known architecture debt
+
+The current governed queue is in [ROADMAP.md](Current-Status) and the evidence behind it is in
+[PRE_P1_SYSTEMATIC_AUDIT.md](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/PRE_P1_SYSTEMATIC_AUDIT.md). The leading items are composition-root
+decomposition, explicit UI/world disposal ownership, production spatial acceleration, real-browser
+investigation journeys, Rust/ABI adversarial campaigns and physical Quest qualification.

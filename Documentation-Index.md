@@ -1,0 +1,81 @@
+> **Generated reference.** This page is published automatically from the version-controlled repository.
+> Canonical source: [`docs/PROJECT_DOCS_INDEX.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/PROJECT_DOCS_INDEX.md). Do not edit this wiki page directly.
+# Project documentation index
+
+Nemosyne keeps a small set of authoritative documents and a larger body of subordinate reference/history. The machine-readable lifecycle map is [`DOCS_MANIFEST.json`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/DOCS_MANIFEST.json). Archived documents are context only and never override active authorities.
+
+## Governing authorities
+
+- [`Nemosyne_Definitive_Vision_and_Roadmap.md`](Vision-and-Roadmap) - canonical product, research, and architecture direction.
+- [`ROADMAP.md`](Current-Status) - canonical live implementation status, programme order, current Streams A-D ownership/collision rules, and review findings.
+- [`../AGENTS.md`](Engineering-Agent-Contract) - canonical tool-neutral engineering/agent contract.
+- [`ARCHITECTURE.md`](Architecture) - active technical reference, subordinate to the governing vision where migration remains incomplete.
+
+Executable facts such as commands, dependency/tool versions, CI topology, coverage thresholds, and package metadata are authoritative only in their executable configuration (`package.json`, workflows, test configs, toolchain files, and source). Documentation should link to those sources instead of copying values that can drift.
+
+## Engineering governance
+
+- [`../CONTRIBUTING.md`](Contributing) - contribution and verification workflow.
+- [`../SECURITY.md`](Security) - vulnerability reporting and security model.
+- [`OWNERSHIP.md`](Ownership) - semantic ownership and specialist review map.
+- [`RFC_PROCESS.md`](RFC-Process) - lightweight threshold for durable architecture/trust-boundary changes.
+- [`rfcs/0003-production-data-lifecycle-and-event-boundary.md`](Production-Data-Lifecycle-RFC) - accepted PT3 production identity, purpose-scoped authorization, lifecycle, event-envelope and runtime-provenance boundary.
+- [`rfcs/0004-governed-data-plane-vertical-slice.md`](Governed-Data-Plane-RFC) - accepted PT4 trust-boundary contract for the first authenticated consent-aware ingestion, storage, export and erasure slice.
+- [`architecture/decisions/README.md`](Architecture-Decisions) - accepted Architecture Decision Records.
+
+## Implementation and engineering reference
+
+- [`IMPLEMENTATION_PLAN_V3.md`](Implementation-Plan) - V3 sequencing and dependency structure; `ROADMAP.md` governs live status.
+- [`DEVELOPER_EXPLAINER.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/DEVELOPER_EXPLAINER.md) - developer onboarding and codebase mental model.
+- [`MIGRATION.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/MIGRATION.md) - migration reference where still applicable.
+- [`CI_TEST_ACCELERATION_STRATEGY.md`](CI-Strategy) - CI evidence/latency strategy and measured sharding work.
+- [`STREAM_A_IMPLEMENTATION_QUALITY_CONTRACT.md`](Implementation-Quality) - quality-process contract created under the previous A/B/C wave; still useful as engineering guidance but not the current Stream A mission.
+- [`STREAM_C_SECURITY_ASSURANCE.md`](Security-Assurance) - security/live-path finding set created under the previous A/B/C wave; unresolved findings are now owned by current Stream D.
+- [`STATISTICAL_METHOD_REGISTER.md`](Statistical-Methods) - governed statistical method inventory.
+- [`GETTING_STARTED.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/GETTING_STARTED.md) - user/developer setup reference.
+- [`../README.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/README.md) - repository entry point.
+
+These documents may describe current implementation but must not override the governing authorities above. Historical stream labels retained in active evidence/reference documents are provenance, not current execution ownership.
+
+## Product and spatial interaction reference
+
+- [`Nemosyne_UX_Flow_and_Spatial_Interface_Design_Spec.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/Nemosyne_UX_Flow_and_Spatial_Interface_Design_Spec.md)
+- [`Nemosyne_VR_UI_Design_System_and_Agent_Spec.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/Nemosyne_VR_UI_Design_System_and_Agent_Spec.md)
+- [`DESIGN_SYSTEM.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/DESIGN_SYSTEM.md)
+
+## Study and research governance
+
+- [`study/README.md`](Study)
+- [`study/PROTOCOL.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/PROTOCOL.md)
+- [`study/ANALYSIS_PLAN.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/ANALYSIS_PLAN.md)
+- [`study/CONFOUNDS.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/CONFOUNDS.md)
+- [`study/REPRESENTATION_EQUIVALENCE.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/REPRESENTATION_EQUIVALENCE.md)
+- [`study/CONSENT.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/CONSENT.md)
+- [`study/DATA_DICTIONARY.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/DATA_DICTIONARY.md)
+- [`study/version.json`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/study/version.json)
+
+Study material is operational research governance; it does not override product/architecture authority.
+
+## GitHub Wiki
+
+The repository GitHub Wiki is a generated reference surface, not an independent documentation authority. `scripts/generate-wiki.mjs` projects every non-historical entry in `DOCS_MANIFEST.json` into Wiki pages and also builds a codebase index from exported TypeScript symbols under `src/`.
+
+`.github/workflows/wiki-sync.yml` validates the projection on pull requests and republishes the Wiki after relevant changes land on `main`. The publish job mirrors the generated output, so manually edited Wiki pages are intentionally replaced rather than allowed to diverge from version-controlled sources.
+
+If information in the Wiki conflicts with repository documentation or executable configuration, the repository source is authoritative. Changes intended for the Wiki must therefore be made to the corresponding source document or generator, reviewed through the normal pull-request process, and then published automatically.
+
+## Historical archive
+
+- [`archive/README.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/archive/README.md) - archive index.
+- Historical roadmaps, completed sprint plans, superseded designs, audits, and point-in-time readiness reports belong under `archive/`.
+- The former root `TEST_READY.md`, `TEST_INFRA.md`, and `draco_viso.md` are archived because their counts, naming, or migration assumptions no longer describe the live project.
+
+## Documentation rules
+
+1. A document may have only one lifecycle/authority classification in `DOCS_MANIFEST.json`.
+2. Canonical authorities should be few. New status documents should normally update `ROADMAP.md` instead.
+3. Historical documents must live under `archive/` and may not be cited as current authority.
+4. Machine-readable facts are not duplicated in agent prose.
+5. Any change to documentation authority or engineering instructions must pass `npm run docs:check`.
+6. If an active document conflicts with a governing authority, update it, clearly subordinate its operational status to `ROADMAP.md`, or archive it as part of the next touching change.
+7. GitHub Wiki pages are generated projections and must not be edited as independent sources of truth.

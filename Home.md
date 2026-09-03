@@ -1,69 +1,35 @@
-# Nemosyne Wiki
+# Nemosyne wiki
 
-Welcome to the Nemosyne VR Data Visualization Framework Wiki!
+This wiki is a **generated navigation and reference surface** for the Nemosyne repository. It is not an independent source of truth.
 
-## 🚀 Quick Links
+The source repository owns all canonical content. Wiki pages are rebuilt after relevant changes land on `main`, preventing the historical wiki from silently drifting behind the implementation.
 
-- **[Getting Started](Getting-Started)** - Your first visualization in 5 minutes
-- **[Architecture](Architecture)** - System design and data flow
-- **[API Reference](API-Reference)** - Complete component documentation
-- **[Physics Guide](Physics-Guide)** - Ammo.js integration
-- **[Examples](Examples)** - Live demos and code samples
-- **[FAQ](FAQ)** - Common questions and troubleshooting
+## Canonical authorities
 
-## 📚 Documentation Sections
+- [product-research-architecture](Vision-and-Roadmap)
+- [implementation-status](Current-Status)
+- [engineering-agent-contract](Engineering-Agent-Contract)
+- [documentation-index](Documentation-Index)
 
-### For Beginners
-1. [Installation](Installation) - Setup your environment
-2. [Hello VR World](Hello-VR-World) - First visualization
-3. [Basic Concepts](Basic-Concepts) - Data topology, layouts, transforms
+## Current engineering reference
 
-### For Developers
-1. [Architecture Overview](Architecture-Overview) - How Nemosyne works
-2. [Component Development](Component-Development) - Create custom artefacts
-3. [Physics Integration](Physics-Integration) - Ammo.js for realistic dynamics
-4. [Performance Optimization](Performance-Optimization) - 10k+ nodes at 60fps
+- [architecture-reference](Architecture)
+- [contribution-process](Contributing)
+- [security-reporting-policy](Security)
+- [semantic-ownership-map](Ownership)
+- [architecture-change-process](RFC-Process)
+- [accepted-production-data-contract](Production-Data-Lifecycle-RFC)
+- [accepted-governed-data-plane-contract](Governed-Data-Plane-RFC)
+- [architecture-decisions-index](Architecture-Decisions)
+- [implementation-sequencing-reference](Implementation-Plan)
+- [implementation-quality-policy](Implementation-Quality)
+- [security-assurance-findings](Security-Assurance)
+- [ci-strategy](CI-Strategy)
+- [statistical-methods](Statistical-Methods)
+- [study-index](Study)
 
-### For Data Scientists
-1. [Data Formats](Data-Formats) - JSON, CSV, WebSocket streaming
-2. [Transform DSL](Transform-DSL) - Map data to visual properties
-3. [Layout Algorithms](Layout-Algorithms) - Choose the right layout
-4. [Case Studies](Case-Studies) - Real-world examples
+## Generated code reference
 
-## 🎨 Component Gallery
+- [Codebase index](Codebase-Index)
 
-### Core Artefacts
-- [Crystal](Crystal) - Scalar data visualization
-- [Sphere](Sphere) - Point data in 3D space
-- [Node](Node) - Network nodes with connections
-- [Pillar](Pillar) - Vertical comparisons
-- [Ring](Ring) - Cyclical data
-
-### Advanced Visualizations
-- [Timeline Spiral](Timeline-Spiral) - Temporal navigation
-- [Graph Force](Graph-Force) - Network topology
-- [Geo Globe](Geo-Globe) - Geographic data
-- [Tree Hierarchical](Tree-Hierarchical) - Hierarchies
-- [Crystal Field](Crystal-Field) - Volumetric data
-
-### Themed Components
-- [Hyperion Collection](Hyperion-Collection) - Hyperion Cantos themed
-
-## 🛠️ Development
-
-- [Contributing Guidelines](Contributing-Guidelines)
-- [Code Style](Code-Style)
-- [Testing](Testing)
-- [Release Process](Release-Process)
-
-## 🔗 Resources
-
-- [GitHub Repository](https://github.com/TsatsuAmable/nemosyne)
-- [NPM Package](https://www.npmjs.com/package/nemosyne)
-- [Interactive Docs](https://nemosyne.dev)
-- [Discord Community](https://discord.gg/nemosyne)
-
----
-
-**Last Updated:** 2026-04-10  
-**Version:** 0.2.0
+Repository: https://github.com/TsatsuAmable/nemosyne
