@@ -26,6 +26,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 - [implementation-quality-policy](Implementation-Quality)
 - [security-assurance-findings](Security-Assurance)
 - [ci-strategy](CI-Strategy)
+- [production-readiness-projection](Production-Readiness)
 - [statistical-methods](Statistical-Methods)
 - [study-index](Study)
 
