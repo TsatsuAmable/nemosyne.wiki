@@ -341,6 +341,7 @@
 | [`src/vr/input/SelectionDispatcher.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/input/SelectionDispatcher.ts) | `SelectionDispatcher`, `SelectionDispatchInfo` |
 | [`src/vr/input/SemanticTargetResolver.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/input/SemanticTargetResolver.ts) | `DEFAULT_RESOLVER_WEIGHTS`, `RankedSemanticTarget`, `SemanticResolverWeights`, `SemanticTargetResolver`, `TargetHoldState` |
 | [`src/vr/input/SystemGestureDetector.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/input/SystemGestureDetector.ts) | `SystemGestureDetector`, `SystemGestureTraceInfo` |
+| [`src/vr/input/XRInputProvider.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/input/XRInputProvider.ts) | `IWSDKXRInputProvider`, `XRInputButtonState`, `XRInputProvider` |
 | [`src/vr/input/pointerRayValidity.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/input/pointerRayValidity.ts) | `isUsablePointerRay` |
 | [`src/vr/interactions/AnomalyTransforms.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/interactions/AnomalyTransforms.ts) | `applyAnomalyHighlight`, `applyOutlierLens`, `clearAnomalyHighlight`, `releaseOutlierLens`, `updateAnomalyPulse` |
 | [`src/vr/interactions/ClusterTransforms.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/interactions/ClusterTransforms.ts) | `applyDendrogramArc`, `applyDensityCloud`, `applyNestedRings`, `autoLayout` |
