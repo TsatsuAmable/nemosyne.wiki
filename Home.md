@@ -13,6 +13,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Current engineering reference
 
+- [product-ux-design-doctrine](User-Experience-Design-Doctrine)
 - [architecture-reference](Architecture)
 - [contribution-process](Contributing)
 - [security-reporting-policy](Security)
