@@ -450,7 +450,7 @@
 | [`src/vr/ui/SchemaMappingPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/SchemaMappingPanel.ts) | `SchemaMappingPanel`, `SchemaMappingPanelOptions` |
 | [`src/vr/ui/SettingsPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/SettingsPanel.ts) | `SettingsPanel`, `SettingsPanelOptions` |
 | [`src/vr/ui/StatusStripController.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/StatusStripController.ts) | `DEFAULT_STATUS_STRIP_STATE`, `InvestigationAnalyticalStatus`, `InvestigationDecisionState`, `InvestigationEvidenceSummary`, `InvestigationOriginSummary`, `InvestigationRecoverySummary`, `InvestigationStatusProjection`, `RepresentationCommitState`, `SEMANTIC_PALETTE`, `SemanticColorRole`, `StatusStripController`, `StatusStripState` |
-| [`src/vr/ui/StatusStripPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/StatusStripPanel.ts) | `StatusStripPanel` |
+| [`src/vr/ui/StatusStripPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/StatusStripPanel.ts) | `StatusStripPanel`, `StatusStripPanelOptions` |
 | [`src/vr/ui/StudyModeModal.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/StudyModeModal.ts) | `StudyModalAction`, `StudyModalState`, `StudyModeModal` |
 | [`src/vr/ui/TelemetryPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/TelemetryPanel.ts) | `TelemetryPanel` |
 | [`src/vr/ui/TooltipManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/TooltipManager.ts) | `TooltipManager`, `TooltipManagerOptions`, `TooltipMeta` |
