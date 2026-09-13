@@ -443,7 +443,7 @@
 | [`src/vr/ui/PanelManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PanelManager.ts) | `PanelManager` |
 | [`src/vr/ui/PanelRolesManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PanelRolesManager.ts) | `PanelRegistration`, `PanelRole`, `PanelRolesManager`, `UIMode` |
 | [`src/vr/ui/PeerPresenceHUD.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PeerPresenceHUD.ts) | `PeerInfo`, `PeerPresenceHUD`, `PeerPresenceHUDOptions` |
-| [`src/vr/ui/PerformancePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PerformancePanel.ts) | `PerformancePanel` |
+| [`src/vr/ui/PerformancePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PerformancePanel.ts) | `PerformancePanel`, `PerformancePanelOptions` |
 | [`src/vr/ui/ProgressiveDisclosure.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/ProgressiveDisclosure.ts) | `DEFAULT_EXPERIENCE_SETTINGS`, `ExperienceSettings`, `PROFILE_CONFIGS`, `ProfilePermissions`, `ProgressiveDisclosureController`, `UserProfile` |
 | [`src/vr/ui/RecommendationPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/RecommendationPanel.ts) | `RecommendationPanel`, `RecommendationPanelOptions` |
 | [`src/vr/ui/RepresentationCarousel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/RepresentationCarousel.ts) | `CandidateRepresentationSpec`, `RepresentationCarousel`, `RepresentationCarouselOptions` |
