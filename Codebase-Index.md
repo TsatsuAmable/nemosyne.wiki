@@ -438,7 +438,7 @@
 | [`src/vr/ui/MonetaExplainerPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/MonetaExplainerPanel.ts) | `MonetaExplainerPanel` |
 | [`src/vr/ui/MovablePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/MovablePanel.ts) | `MovablePanel`, `PanelCameraGroup` |
 | [`src/vr/ui/NarrativeStrip.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/NarrativeStrip.ts) | `NarrativeStrip`, `NarrativeStripOptions` |
-| [`src/vr/ui/NetworkPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/NetworkPanel.ts) | `NetworkPanel` |
+| [`src/vr/ui/NetworkPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/NetworkPanel.ts) | `NetworkPanel`, `NetworkPanelOptions` |
 | [`src/vr/ui/OperationLogPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/OperationLogPanel.ts) | `OperationLogEntry`, `OperationLogPanel` |
 | [`src/vr/ui/PanelManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PanelManager.ts) | `PanelManager` |
 | [`src/vr/ui/PanelRolesManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/PanelRolesManager.ts) | `PanelRegistration`, `PanelRole`, `PanelRolesManager`, `UIMode` |
