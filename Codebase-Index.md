@@ -420,6 +420,7 @@
 | [`src/vr/ui-system/tokens.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/tokens.ts) | `COLOR_TOKENS`, `CSS_VARIABLES`, `cssHex`, `DEPTH_TOKENS`, `injectCssVariables`, `SPACING_TOKENS`, `SPATIAL_ZONES`, `toCssHex`, `TOKEN_SET_VERSION`, `TYPOGRAPHY_TOKENS` |
 | [`src/vr/ui/AsymmetricDesktopCompanion.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/AsymmetricDesktopCompanion.ts) | `AsymmetricDesktopCompanion`, `AsymmetricDesktopCompanionOptions` |
 | [`src/vr/ui/CanvasTextureCacheManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/CanvasTextureCacheManager.ts) | `CanvasCacheEntry`, `CanvasTextureCacheManager` |
+| [`src/vr/ui/CapabilityGuidePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/CapabilityGuidePanel.ts) | `CapabilityGuidePanel`, `CapabilityGuidePanelOptions` |
 | [`src/vr/ui/ChartPlanePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/ChartPlanePanel.ts) | `ChartPlanePanel` |
 | [`src/vr/ui/ContextualTaskSurface.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/ContextualTaskSurface.ts) | `ContextualTaskSurface`, `ContextualTaskSurfaceCallbacks`, `InvestigatorTaskAvailability`, `TASK_SURFACE_ACTIONS`, `TaskIntent`, `TaskSurfaceAction`, `TopologyType` |
 | [`src/vr/ui/DashboardManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/DashboardManager.ts) | `DashboardManager` |
