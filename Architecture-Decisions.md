@@ -29,3 +29,4 @@ Each ADR contains:
 - [ADR-0003: Production-path evidence](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0003-production-path-evidence.md)
 - [ADR-0004: Executable configuration is authoritative for machine facts](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0004-executable-configuration-authority.md)
 - [ADR-0005: Production persistence authorities](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0005-production-persistence-authorities.md)
+- [ADR-0006: Moneta stability-certificate authority and scientific abstention](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0006-moneta-stability-certificate-authority-and-abstention.md)
