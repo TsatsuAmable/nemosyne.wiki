@@ -4,6 +4,25 @@ This wiki is a **generated navigation and reference surface** for the Nemosyne r
 
 The source repository owns all canonical content. Wiki pages are rebuilt after relevant changes land on `main`, preventing the historical wiki from silently drifting behind the implementation.
 
+## Live execution frontier
+
+Roadmap snapshot: **16 September 2026**. [Open the full current status](Current-Status).
+
+```text
+Stream A STOP
+  -> Stream B Relationship Graph V1 STOP
+    -> Stream C bounded C1-C4 implementation/evidence LANDED
+      -> P1-PT PT0-PT8 LANDED / bounded STOP where declared
+        -> P1-UXR ACTIVE (UXR1 software fix-forward landed / physical evidence open; UXR2/UXR3 next)
+          -> PT9 Moneta learning-evidence pipeline
+            -> PT10 private-preview product/discovery learning loop
+              -> post-PT9 RepresentationOntology / RepresentationGraph / compositional full-Moneta work
+
+Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
+```
+
+This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not maintain a second status authority.
+
 ## Canonical authorities
 
 - [product-research-architecture](Vision-and-Roadmap)
