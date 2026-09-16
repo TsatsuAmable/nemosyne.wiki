@@ -4,7 +4,7 @@
 
 **Status:** current technical reference
 **Updated:** 24 August 2026
-**Governing specification:** [Nemosyne Definitive Vision and Roadmap V3](Vision-and-Roadmap)
+**Governing specification:** [Nemosyne Definitive Vision and Roadmap V3.1](Vision-and-Roadmap)
 
 ## Authority model
 
