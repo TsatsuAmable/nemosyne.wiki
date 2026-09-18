@@ -6,14 +6,14 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **16 September 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **18 September 2026**. [Open the full current status](Current-Status).
 
 ```text
 Stream A STOP
   -> Stream B Relationship Graph V1 STOP
     -> Stream C bounded C1-C4 implementation/evidence LANDED
       -> P1-PT PT0-PT8 LANDED / bounded STOP where declared
-        -> P1-UXR ACTIVE (UXR1 software fix-forward landed / physical evidence open; UXR2/UXR3 next)
+        -> P1-UXR ACTIVE (UXR0-UXR2 bounded software landed; UXR3 active; physical evidence open)
           -> PT9 Moneta learning-evidence pipeline
             -> PT10 private-preview product/discovery learning loop
               -> post-PT9 RepresentationOntology / RepresentationGraph / compositional full-Moneta work
