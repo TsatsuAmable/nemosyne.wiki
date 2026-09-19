@@ -6,7 +6,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **18 September 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **19 September 2026**. [Open the full current status](Current-Status).
 
 ```text
 Stream A STOP
@@ -14,8 +14,12 @@ Stream A STOP
     -> Stream C bounded C1-C4 implementation/evidence LANDED
       -> P1-PT PT0-PT8 LANDED / bounded STOP where declared
         -> P1-UXR ACTIVE (UXR0-UXR2 bounded software landed; UXR3 active; physical evidence open)
-          -> PT9 Moneta learning-evidence pipeline
-            -> PT10 private-preview product/discovery learning loop
+          -> UXR4 verification refocus
+            -> UXR5 physical Quest qualification + P1-UXR STOP
+              -> P1-WP web productionization + internet deployment
+                -> P1-WQ web investigator qualification
+                  -> PT9 Moneta learning-evidence pipeline
+                    -> PT10 private-preview product/discovery learning loop
               -> post-PT9 RepresentationOntology / RepresentationGraph / compositional full-Moneta work
 
 Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
