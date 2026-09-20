@@ -18,10 +18,11 @@ Stream A STOP
             -> UXR5 physical Quest qualification + P1-UXR STOP
               -> P1-WP web productionization + internet deployment
                 -> P1-WQ web investigator qualification
-                  -> PT9 Moneta learning-evidence pipeline
-                    -> PT10 private-preview product/discovery learning loop
-                      -> P1-MCR compositional RepresentationGraph / SemanticEmbodiment / SpatialEmbodiment expansion
-                         (evolutionary synthesis/search remains a separate laboratory workstream)
+                  -> P1-TEC trustworthy-evidence closure
+                    -> PT9 Moneta learning-evidence pipeline
+                      -> PT10 private-preview product/discovery learning loop
+                        -> P1-MCR compositional RepresentationGraph / SemanticEmbodiment / SpatialEmbodiment expansion
+                           (evolutionary synthesis/search remains a separate laboratory workstream)
 
 Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
 ```
