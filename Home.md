@@ -13,14 +13,15 @@ Stream A STOP
   -> Stream B Relationship Graph V1 STOP
     -> Stream C bounded C1-C4 implementation/evidence LANDED
       -> P1-PT PT0-PT8 LANDED / bounded STOP where declared
-        -> P1-UXR ACTIVE (UXR0-UXR2 bounded software landed; UXR3 active; physical evidence open)
+        -> P1-UXR ACTIVE (UXR0-UXR3 bounded software landed/STOP; UXR4-UXR5 evidence open)
           -> UXR4 verification refocus
             -> UXR5 physical Quest qualification + P1-UXR STOP
               -> P1-WP web productionization + internet deployment
                 -> P1-WQ web investigator qualification
                   -> PT9 Moneta learning-evidence pipeline
                     -> PT10 private-preview product/discovery learning loop
-              -> post-PT9 RepresentationOntology / RepresentationGraph / compositional full-Moneta work
+                      -> P1-MCR compositional RepresentationGraph / SemanticEmbodiment / SpatialEmbodiment expansion
+                         (evolutionary synthesis/search remains a separate laboratory workstream)
 
 Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
 ```

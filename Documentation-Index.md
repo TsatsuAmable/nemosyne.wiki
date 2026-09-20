@@ -27,6 +27,7 @@ Executable facts such as commands, dependency/tool versions, CI topology, covera
 ## Implementation and engineering reference
 
 - [`IMPLEMENTATION_PLAN_V3.md`](Implementation-Plan) - V3 sequencing and dependency structure; `ROADMAP.md` governs live status.
+- [`roadmap/P1_MCR_COMPOSITIONAL_REPRESENTATION_EXPANSION.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/roadmap/P1_MCR_COMPOSITIONAL_REPRESENTATION_EXPANSION.md) - dedicated downstream Moneta compositional-representation workstream; reuses RepresentationGraph, semantic/spatial embodiment contracts and keeps evolutionary synthesis/search separate.
 - [`DEVELOPER_EXPLAINER.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/DEVELOPER_EXPLAINER.md) - developer onboarding and codebase mental model.
 - [`MIGRATION.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/MIGRATION.md) - migration reference where still applicable.
 - [`CI_TEST_ACCELERATION_STRATEGY.md`](CI-Strategy) - CI evidence/latency strategy and measured sharding work.
