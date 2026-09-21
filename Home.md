@@ -6,7 +6,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **20 September 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **21 September 2026**. [Open the full current status](Current-Status).
 
 ```text
 Stream A STOP
@@ -48,9 +48,6 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [accepted-governed-data-plane-contract](Governed-Data-Plane-RFC)
 - [accepted-persistence-architecture](Persistence-Architecture-RFC)
 - [architecture-decisions-index](Architecture-Decisions)
-- [implementation-sequencing-reference](Implementation-Plan)
-- [implementation-quality-policy](Implementation-Quality)
-- [security-assurance-findings](Security-Assurance)
 - [ci-strategy](CI-Strategy)
 - [production-readiness-projection](Production-Readiness)
 - [statistical-methods](Statistical-Methods)
