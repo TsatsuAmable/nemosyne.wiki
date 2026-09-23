@@ -472,7 +472,7 @@
 | [`src/vr/ui/VRConsole.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/VRConsole.ts) | `VRConsole` |
 | [`src/vr/ui/ValidationOperatorPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/ValidationOperatorPanel.ts) | `ValidationDeliveryUiState`, `ValidationOperatorPanel` |
 | [`src/vr/ui/VaultPanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/VaultPanel.ts) | `VaultPanel`, `VaultPanelOptions` |
-| [`src/vr/ui/WorkspaceSurfaceManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/WorkspaceSurfaceManager.ts) | `WorkspaceSurfaceManager`, `WorkspaceSurfaceRegistrationOptions`, `WorkspaceSurfaceState` |
+| [`src/vr/ui/WorkspaceSurfaceManager.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/WorkspaceSurfaceManager.ts) | `WorkspaceSurface`, `WorkspaceSurfaceManager`, `WorkspaceSurfaceRegistrationOptions`, `WorkspaceSurfaceState` |
 | [`src/vr/ui/panelLayout.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/panelLayout.ts) | `ANCHOR_TORSO_WORLD_Y`, `applyPanelLayout`, `fanSlot`, `PANEL_LAYOUT`, `PanelLayoutKey`, `UI_TREATMENT_VERSION`, `Vec3` |
 | [`src/wasm/ColumnarBoundary.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/wasm/ColumnarBoundary.ts) | `datasetColumnCount`, `datasetRowCount`, `executeOperation`, `getDatasetJson`, `parseDatasetBytes`, `rowMaterialisationCount` |
 | [`src/wasm/CommandApplier.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/wasm/CommandApplier.ts) | `COMMAND_MAGIC`, `COMMAND_VERSION`, `CommandApplier`, `OP_CREATE_NODE`, `OP_DESTROY_NODE`, `OP_SET_COLOR`, `OP_UPDATE_INSTANCES`, `OP_UPDATE_TRANSFORM`, `ParsedCommand` |
