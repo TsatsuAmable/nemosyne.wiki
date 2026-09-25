@@ -180,7 +180,6 @@
 | [`src/moneta/embodiment/TopologyInteractionOwner.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/embodiment/TopologyInteractionOwner.ts) | `TopologyInteractionOwner` |
 | [`src/moneta/embodiment/TopologyLayoutEmbodiment.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/embodiment/TopologyLayoutEmbodiment.ts) | `TopologyLayoutEmbodiment` |
 | [`src/moneta/evidence/EvidenceStore.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/evidence/EvidenceStore.ts) | `EvidenceStore` |
-| [`src/moneta/evidence/EvidenceWeightedScorer.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/evidence/EvidenceWeightedScorer.ts) | `EvidenceWeightedScorer` |
 | [`src/moneta/evidence/MonetaEmpiricalTuner.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/evidence/MonetaEmpiricalTuner.ts) | `EmpiricalTuningSummary`, `MonetaEmpiricalTuner`, `TunedLayoutPreference` |
 | [`src/moneta/evidence/PerceptualFitnessEvidence.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/evidence/PerceptualFitnessEvidence.ts) | `InteractionSignals`, `MeasuredPerceptualEvidence`, `MetricFidelity`, `MetricFidelityClass`, `PERCEPTUAL_FITNESS_EVIDENCE_VERSION`, `PerceptualFitnessEvidence`, `PerceptualPriors`, `validatePerceptualFitnessEvidence`, `ViewpointSample` |
 | [`src/moneta/evidence/types.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/moneta/evidence/types.ts) | `EmpiricalOutcome`, `EmpiricalUtilityScore`, `EmpiricalWeightModifiers` |
