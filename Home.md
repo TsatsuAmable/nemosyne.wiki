@@ -44,6 +44,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [security-reporting-policy](Security)
 - [semantic-ownership-map](Ownership)
 - [architecture-change-process](RFC-Process)
+- [proposed-persisted-evidence-contract](Proposed-Persisted-Evidence-Replay-RFC)
 - [accepted-production-data-contract](Production-Data-Lifecycle-RFC)
 - [accepted-governed-data-plane-contract](Governed-Data-Plane-RFC)
 - [accepted-persistence-architecture](Persistence-Architecture-RFC)
