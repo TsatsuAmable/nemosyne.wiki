@@ -6,7 +6,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **28 September 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **29 September 2026**. [Open the full current status](Current-Status).
 
 ```text
 Stream A STOP
