@@ -18,13 +18,17 @@ Stream A STOP
             -> UXR5 physical Quest qualification + P1-UXR STOP
               -> P1-WP web productionization + internet deployment
                 -> P1-WQ web investigator qualification
-                  -> P1-TEC trustworthy-evidence closure
-                    -> PT9 Moneta learning-evidence pipeline
-                      -> PT10 private-preview product/discovery learning loop
-                        -> P1-MCR compositional RepresentationGraph / SemanticEmbodiment / SpatialEmbodiment expansion
-                           (evolutionary synthesis/search remains a separate laboratory workstream)
+                  -> FM0 / P1-TEC trustworthy-evidence closure
+                    -> FM1 question-aware Moneta
+                      -> FM2 alternative-aware Moneta / Road Not Taken
+                        -> FM3 compositional Moneta (P1-MCR MCR2-MCR4)
+                          -> FM4 resolution-adaptive Moneta
+                            -> FM5 qualified System-1-assisted proposals
+                              -> FM6 human-refined Moneta (PT9; PT10/private-preview evidence loop)
+                                -> FM7 bounded representation search / synthesis handoff
+                                  -> FM8 controlled Full Moneta
 
-Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
+Preparatory contract, UX prototype, research and laboratory work may run earlier when non-colliding, but production promotion follows the capability/evidence prerequisites above. Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
 ```
 
 This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not maintain a second status authority.
