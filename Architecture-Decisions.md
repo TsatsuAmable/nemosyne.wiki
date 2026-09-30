@@ -33,3 +33,4 @@ Each ADR contains:
 - [ADR-0007: Rust-issued trustworthy evidence receipts and live resolution authority](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0007-trustworthy-evidence-receipt-authority.md)
 
 - [ADR-0008: Explicit receipt-bearing package and investigation digest](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0008-receipt-bearing-package-and-digest.md) — bounded RFC 0009 package/digest infrastructure; governed replay remains unavailable.
+- [ADR-0009: AP-INV Architecture Preflight for FM1 Question-Aware Moneta](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0009-ap-inv-fm1-question-aware-investigation.md) — defines investigation graph boundaries and versioned intent.
