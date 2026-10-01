@@ -22,7 +22,7 @@ Executable facts such as commands, dependency/tool versions, CI topology, covera
 - [`rfcs/0003-production-data-lifecycle-and-event-boundary.md`](Production-Data-Lifecycle-RFC) - accepted PT3 production identity, purpose-scoped authorization, lifecycle, event-envelope and runtime-provenance boundary.
 - [`rfcs/0004-governed-data-plane-vertical-slice.md`](Governed-Data-Plane-RFC) - accepted PT4 trust-boundary contract for the first authenticated consent-aware ingestion, storage, export and erasure slice.
 - [`rfcs/0005-persistence-architecture-rationalisation.md`](Persistence-Architecture-RFC) - accepted persistence architecture: PostgreSQL is the canonical production server database, one versioned IndexedDB database is the canonical durable browser database, and database implementations remain behind explicit persistence ports.
-- [`rfcs/0009-persisted-governed-evidence-replay.md`](Persisted-Evidence-Replay-RFC) - accepted TEC1 receipt-bearing package/replay contract; bounded package/digest support implemented, governed replay integration remains open.
+- [`rfcs/0009-persisted-governed-evidence-replay.md`](Persisted-Evidence-Replay-RFC) - accepted TEC1 receipt-bearing package/replay contract: the V3 evidence format and the governed replay contract that consumes it.
 - [`architecture/decisions/README.md`](Architecture-Decisions) - accepted Architecture Decision Records.
 
 ## Implementation and engineering reference
