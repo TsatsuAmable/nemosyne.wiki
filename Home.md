@@ -42,8 +42,10 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 
 ## Current engineering reference
 
+- [semantic-embodiment-vision-clarification](Semantic-Embodiment-Vision-Clarification)
 - [product-ux-design-doctrine](User-Experience-Design-Doctrine)
 - [architecture-reference](Architecture)
+- [full-moneta-semantic-embodiment-architecture](Full-Moneta-Semantic-Embodiment-Architecture)
 - [contribution-process](Contributing)
 - [security-reporting-policy](Security)
 - [semantic-ownership-map](Ownership)
