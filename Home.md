@@ -13,7 +13,9 @@ P1-TEC / FM0 evidence closure
   -> L2-FORMA-1 first static Forma vertical slice
   -> FM3/4 composition + resolution qualification
   -> FM5 System-1 assistance
-  -> FM6/7 governed learning + search
+  -> FM6 human refinement / Forma knowledge
+  -> FM7 searching / synthesizing Moneta
+
 
 parallel when evidence/collision rules allow: UXR4/5 physical qualification + QCA0-QCA5
 then: P1-WP -> P1-WQ -> PT9/PT10
