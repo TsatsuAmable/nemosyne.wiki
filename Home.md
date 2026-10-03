@@ -9,26 +9,14 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 Roadmap snapshot: **3 October 2026**. [Open the full current status](Current-Status).
 
 ```text
-Stream A STOP
-  -> Stream B Relationship Graph V1 STOP
-    -> Stream C bounded C1-C4 implementation/evidence LANDED
-      -> P1-PT PT0-PT8 LANDED / bounded STOP where declared
-        -> P1-UXR ACTIVE (UXR0-UXR3 bounded software landed/STOP; UXR4-UXR5 evidence open)
-          -> UXR4 verification refocus
-            -> UXR5 physical Quest qualification + P1-UXR STOP
-              -> P1-WP web productionization + internet deployment
-                -> P1-WQ web investigator qualification
-                  -> FM0 / P1-TEC trustworthy-evidence closure
-                    -> FM1 question-aware Moneta
-                      -> FM2 alternative-aware Moneta / Road Not Taken
-                        -> FM3 compositional Moneta (P1-MCR MCR2-MCR4)
-                          -> FM4 resolution-adaptive Moneta
-                            -> FM5 qualified System-1-assisted proposals
-                              -> FM6 human-refined Moneta (PT9; PT10/private-preview evidence loop)
-                                -> FM7 bounded representation search / synthesis handoff
-                                  -> FM8 controlled Full Moneta
+P1-TEC / FM0 evidence closure
+  -> L2-FORMA-1 first static Forma vertical slice
+  -> FM3/4 composition + resolution qualification
+  -> FM5 System-1 assistance
+  -> FM6/7 governed learning + search
 
-Preparatory contract, UX prototype, research and laboratory work may run earlier when non-colliding, but production promotion follows the capability/evidence prerequisites above. Physical Quest/human evidence gates run when their claims require them; they do not block unrelated software work.
+parallel when evidence/collision rules allow: UXR4/5 physical qualification + QCA0-QCA5
+then: P1-WP -> P1-WQ -> PT9/PT10
 ```
 
 This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not maintain a second status authority.
