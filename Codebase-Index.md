@@ -274,7 +274,7 @@
 | [`src/types/EvidenceHierarchy.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/types/EvidenceHierarchy.ts) | `EVIDENCE_ORDER`, `EvidenceHierarchyRegistry`, `EvidenceLevel`, `FeatureEvidenceRecord` |
 | [`src/types/HardwareValidationMatrix.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/types/HardwareValidationMatrix.ts) | `HardwareTestSuite`, `HardwareValidationMatrixRegistry`, `HardwareValidationRun`, `HeadsetDevice` |
 | [`src/types/topology.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/types/topology.ts) | `TopologyType`, `TopologyTypes`, `TopologyTypeValue` |
-| [`src/ui/FileLoader.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/ui/FileLoader.ts) | `FileLoaderLoadEvent`, `FileLoaderOptions`, `FileLoaderUI` |
+| [`src/ui/FileLoader.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/ui/FileLoader.ts) | `FileLoaderLoadEvent`, `FileLoaderOptions`, `FileLoaderUI`, `MAX_DATASET_NAME_LEN`, `MAX_IMPORT_BYTES`, `MAX_IMPORT_COLUMNS`, `MAX_IMPORT_ROWS`, `sanitizeDatasetName` |
 | [`src/ui/components/BaseComponent.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/ui/components/BaseComponent.ts) | `BaseComponent`, `ComponentProperties`, `defineComponent` |
 | [`src/ui/components/Button.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/ui/components/Button.ts) | `Button`, `ButtonProperties`, `ButtonSize`, `ButtonVariant` |
 | [`src/ui/components/Card.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/ui/components/Card.ts) | `Card`, `CardProperties` |
