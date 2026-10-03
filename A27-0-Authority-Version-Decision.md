@@ -8,6 +8,8 @@
 **Scope:** the identity/admission/version seam requested by [ERA-ASTRA1](Architecture-2027-Review), not a repeat architecture review.<br>
 **Governing authorities:** [Definitive Vision](Vision-and-Roadmap), [ROADMAP](Current-Status), [Full-Moneta target](Full-Moneta-Semantic-Embodiment-Architecture). [RFC 0010](Semantic-Snapshot-Forma-Admission-RFC) records explicit project-owner acceptance of the contracts below on 3 October 2026, following review of PR #927 at `4cc007827e9103d0e8efd2ddcef8e025e5372dd6`. The architecture acceptance gate is satisfied; implementation starts from fresh main after integration of this PR, under the dependencies and exclusive ownership in §14.
 
+> **Subsequent vision reconciliation:** PR #929 added dual epistemic purposes. [A27-1](A27-1-Dual-Epistemic-Reassessment) identifies affected context/admission/preservation contracts; [RFC 0011](Dual-Epistemic-Preservation-RFC) proposes their amendment. Historical acceptance below is preserved; ROADMAP qualifies readiness at those seams.
+
 ## 1. Decision summary
 
 1. Introduce `SemanticSnapshotV1`: an immutable, bounded, decision-independent projection of authoritative analytical outputs and exact evidence references. It is a new contract, not a new analytical store or a renamed `SemanticEmbodimentGraphV1`.
