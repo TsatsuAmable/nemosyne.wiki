@@ -318,8 +318,6 @@
 | [`src/vr/artifacts/TechnoCoreNode.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/artifacts/TechnoCoreNode.ts) | `TechnoCoreDecisionState`, `TechnoCoreNode`, `TechnoCoreNodeOptions` |
 | [`src/vr/artifacts/UserCloudAvatar.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/artifacts/UserCloudAvatar.ts) | `UserCloudAvatar` |
 | [`src/vr/audio/SelectionFeedback.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/audio/SelectionFeedback.ts) | `SelectionFeedback`, `SelectionFeedbackOptions` |
-| [`src/vr/audio/SpatialAudioNarrator.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/audio/SpatialAudioNarrator.ts) | `SpatialAudioNarrator` |
-| [`src/vr/audio/SpatialAudioSynthesizer.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/audio/SpatialAudioSynthesizer.ts) | `SpatialAudioOptions`, `SpatialAudioSynthesizer` |
 | [`src/vr/coordinators/AdaptiveAssistController.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/coordinators/AdaptiveAssistController.ts) | `AdaptiveAssistController`, `AdaptiveAssistControllerOptions` |
 | [`src/vr/coordinators/AnalysisStoryExporter.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/coordinators/AnalysisStoryExporter.ts) | `AnalysisStoryExporter`, `AnalysisStoryHost` |
 | [`src/vr/coordinators/CollaborationCoordinator.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/coordinators/CollaborationCoordinator.ts) | `CollaborationCoordinator`, `CollaborationCoordinatorOptions`, `CollaborationPresencePort`, `CollaborationPresentationPort`, `CollaborationStatus`, `NetworkEvent`, `NetworkManagerLike` |
