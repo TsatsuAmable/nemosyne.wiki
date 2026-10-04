@@ -10,12 +10,13 @@ Roadmap snapshot: **4 October 2026**. [Open the full current status](Current-Sta
 
 ```text
 P1-TEC / FM0 finite evidence closure
-  -> FM5 governed System-1 advisory + held-out/target-device qualification [ACTIVE]
-  -> FM6 learned-prior product qualification
-  -> FM7 product search/synthesis integration + qualification
+  -> applicable grounded-evidence gates for each downstream claim
+owner review of FM-DSE ADAPT design
+  -> DSE0 schema/falsifiers -> DSE1 bounded grounded overview -> DSE2/DSE3
   -> FM8 integrated product/human/device qualification
 residual before FM8 completion: FM1/FM2 user-facing intent/alternative actions
-parallel when disjoint: UXR4/5 physical qualification + QCA0 Quest baseline
+remaining FM5: measured advisory value and target-device qualification
+parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
 then: P1-WP -> P1-WQ -> PT9/PT10
 ```
 
@@ -34,6 +35,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [product-ux-design-doctrine](User-Experience-Design-Doctrine)
 - [architecture-reference](Architecture)
 - [full-moneta-semantic-embodiment-architecture](Full-Moneta-Semantic-Embodiment-Architecture)
+- [proposed-dataset-first-semantic-embodiment-design](Dataset-First-Semantic-Embodiment)
 - [architecture-2027-review](Architecture-2027-Review)
 - [dual-epistemic-architecture-reassessment](A27-1-Dual-Epistemic-Reassessment)
 - [dual-epistemic-preservation-rfc](Dual-Epistemic-Preservation-RFC)
