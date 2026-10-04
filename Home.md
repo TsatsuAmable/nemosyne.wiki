@@ -15,8 +15,7 @@ P1-TEC / FM0 evidence closure
   -> FM5 System-1 assistance
   -> FM6 human refinement / Forma knowledge
   -> FM7 searching / synthesizing Moneta
-
-
+  -> FM8 full Moneta / controlled adaptive representation
 parallel when evidence/collision rules allow: UXR4/5 physical qualification + QCA0-QCA5
 then: P1-WP -> P1-WQ -> PT9/PT10
 ```
