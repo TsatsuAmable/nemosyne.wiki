@@ -15,6 +15,8 @@ Executable facts such as commands, dependency/tool versions, CI topology, covera
 
 ## Engineering governance
 
+- [`rfcs/0012-minimum-nemosyne-architecture.md`](Minimum-Nemosyne-Architecture-RFC) - proposed minimum architecture and removal-first disposition register; start here for what to delete, merge, defer or externalize before implementing the dataset design.
+
 - [`../CONTRIBUTING.md`](Contributing) - contribution and verification workflow.
 - [`../SECURITY.md`](Security) - vulnerability reporting and security model.
 - [`OWNERSHIP.md`](Ownership) - semantic ownership and specialist review map.
@@ -47,7 +49,7 @@ These documents may describe current implementation but must not override the go
 ## Product and spatial interaction reference
 
 - [`SEMANTIC_EMBODIMENT_VISION_CLARIFICATION.md`](Semantic-Embodiment-Vision-Clarification) - concise vision clarification: Moneta Forma as a semantic-to-perceptual responsibility, dataset-level embodiment, multimodal encoding and perturbation as sensory interrogation; subordinate to the Definitive Vision and live roadmap.
-- [`architecture/MONETA_DATASET_FIRST_SEMANTIC_EMBODIMENT.md`](Dataset-First-Semantic-Embodiment) - proposed comprehensive ADAPT design for dataset-first, dual-mode, explainable embodiment: FM0-FM8 integration, bounded semantic working sets, performance, human feedback, search/evolution, research gaps and DSE0-DSE6 delivery.
+- [`architecture/MONETA_DATASET_FIRST_SEMANTIC_EMBODIMENT.md`](Dataset-First-Semantic-Embodiment) - detailed dataset-first dual-mode contracts, FM0-FM8 evidence, performance and research gaps; RFC 0012 narrows initial delivery and makes advanced extensions conditional.
 - [`NEMOSYNE_USER_EXPERIENCE_DESIGN_DOCTRINE.md`](User-Experience-Design-Doctrine) - normative UX doctrine for semantic fidelity, semantic level of detail, progressive streaming, bounded resource use, long-session stability, and hardware-scaled headroom; subordinate to the Definitive Vision.
 - [`Nemosyne_UX_Flow_and_Spatial_Interface_Design_Spec.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/Nemosyne_UX_Flow_and_Spatial_Interface_Design_Spec.md)
 - [`Nemosyne_VR_UI_Design_System_and_Agent_Spec.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/Nemosyne_VR_UI_Design_System_and_Agent_Spec.md)

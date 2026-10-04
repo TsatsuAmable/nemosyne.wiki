@@ -11,9 +11,10 @@ Roadmap snapshot: **4 October 2026**. [Open the full current status](Current-Sta
 ```text
 P1-TEC / FM0 finite evidence closure
   -> applicable grounded-evidence gates for each downstream claim
-owner review of FM-DSE ADAPT design
+owner review of RFC0012 minimum architecture + retained FM-DSE contracts
   -> DSE0 schema/falsifiers -> DSE1 bounded grounded overview -> DSE2/DSE3
-  -> FM8 integrated product/human/device qualification
+  -> smallest complete investigation loop; DSE6 qualification starts at DSE1
+conditional later: DSE4 multi-dataset / DSE5 runtime intelligence -> remaining Full Moneta exits
 residual before FM8 completion: FM1/FM2 user-facing intent/alternative actions
 remaining FM5: measured advisory value and target-device qualification
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
@@ -31,6 +32,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 
 ## Current engineering reference
 
+- [proposed-minimum-architecture-rfc](Minimum-Nemosyne-Architecture-RFC)
 - [semantic-embodiment-vision-clarification](Semantic-Embodiment-Vision-Clarification)
 - [product-ux-design-doctrine](User-Experience-Design-Doctrine)
 - [architecture-reference](Architecture)
