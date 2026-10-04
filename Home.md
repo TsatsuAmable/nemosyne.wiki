@@ -6,10 +6,11 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **3 October 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **4 October 2026**. [Open the full current status](Current-Status).
 
 ```text
 P1-TEC / FM0 evidence closure
+  -> dual-epistemic contract repair DM-0..DM-3 (RFC 0011 / audit addendum)
   -> L2-FORMA-1 first static Forma vertical slice
   -> FM3/4 composition + resolution qualification
   -> FM5 System-1 assistance
@@ -53,6 +54,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [production-readiness-projection](Production-Readiness)
 - [statistical-methods](Statistical-Methods)
 - [study-index](Study)
+- [full-moneta-completeness-audit](Full-Moneta-Completeness-Audit)
 
 ## Generated code reference
 
