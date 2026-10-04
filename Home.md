@@ -57,6 +57,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [statistical-methods](Statistical-Methods)
 - [study-index](Study)
 - [full-moneta-completeness-audit](Full-Moneta-Completeness-Audit)
+- [dse0-preflight-removal-inventory](DSE0-Preflight-and-Removal-Inventory)
 
 ## Generated code reference
 
