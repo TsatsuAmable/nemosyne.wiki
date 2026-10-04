@@ -9,15 +9,13 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 Roadmap snapshot: **4 October 2026**. [Open the full current status](Current-Status).
 
 ```text
-P1-TEC / FM0 evidence closure
-  -> dual-epistemic contract repair DM-0..DM-3 (RFC 0011 / audit addendum)
-  -> L2-FORMA-1 first static Forma vertical slice
-  -> FM3/4 composition + resolution qualification
-  -> FM5 System-1 assistance
-  -> FM6 human refinement / Forma knowledge
-  -> FM7 searching / synthesizing Moneta
-  -> FM8 full Moneta / controlled adaptive representation
-parallel when evidence/collision rules allow: UXR4/5 physical qualification + QCA0-QCA5
+P1-TEC / FM0 finite evidence closure
+  -> FM5 governed System-1 advisory + held-out/target-device qualification [ACTIVE]
+  -> FM6 learned-prior product qualification
+  -> FM7 product search/synthesis integration + qualification
+  -> FM8 integrated product/human/device qualification
+residual before FM8 completion: FM1/FM2 user-facing intent/alternative actions
+parallel when disjoint: UXR4/5 physical qualification + QCA0 Quest baseline
 then: P1-WP -> P1-WQ -> PT9/PT10
 ```
 
