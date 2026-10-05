@@ -6,7 +6,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **4 October 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **5 October 2026**. [Open the full current status](Current-Status).
 
 ```text
 P1-TEC / FM0 finite evidence closure
@@ -15,7 +15,7 @@ owner review of RFC0012 minimum architecture + retained FM-DSE contracts
   -> DSE0 schema/falsifiers -> DSE1 bounded grounded overview -> DSE2/DSE3
   -> smallest complete investigation loop; DSE6 qualification starts at DSE1
 conditional later: DSE4 multi-dataset / DSE5 runtime intelligence -> remaining Full Moneta exits
-residual before FM8 completion: FM1/FM2 user-facing intent/alternative actions
+residual before FM8 completion: FM1/FM2 investigator-visible surface qualification + V4 direct-loop lineage capture
 remaining FM5: measured advisory value and target-device qualification
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
 then: P1-WP -> P1-WQ -> PT9/PT10
