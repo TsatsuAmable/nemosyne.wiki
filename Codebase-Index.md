@@ -329,7 +329,7 @@
 | [`src/vr/InputRouter.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/InputRouter.ts) | `InputRouter` |
 | [`src/vr/InputTelemetry.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/InputTelemetry.ts) | `InputTelemetry` |
 | [`src/vr/Locomotion.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/Locomotion.ts) | `Locomotion` |
-| [`src/vr/VRButton.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/VRButton.ts) | `NemosyneVRButton` |
+| [`src/vr/VRButton.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/VRButton.ts) | `interpretSessionRequestError`, `NemosyneVRButton` |
 | [`src/vr/World.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/World.ts) | `World` |
 | [`src/vr/WorldTheme.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/WorldTheme.ts) | `WorldTheme` |
 | [`src/vr/animation/SpatialTween.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/animation/SpatialTween.ts) | `SpatialTweenManager`, `TweenOptions` |
