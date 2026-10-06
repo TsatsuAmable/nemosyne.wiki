@@ -6,7 +6,7 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **5 October 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **6 October 2026**. [Open the full current status](Current-Status).
 
 ```text
 P1-TEC / FM0 finite evidence closure
