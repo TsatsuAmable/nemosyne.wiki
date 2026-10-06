@@ -32,6 +32,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 
 ## Current engineering reference
 
+- [fm8-composition-evidence-binding-rfc](FM8-Composition-Evidence-Binding-RFC)
 - [proposed-minimum-architecture-rfc](Minimum-Nemosyne-Architecture-RFC)
 - [semantic-embodiment-vision-clarification](Semantic-Embodiment-Vision-Clarification)
 - [product-ux-design-doctrine](User-Experience-Design-Doctrine)
