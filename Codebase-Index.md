@@ -456,8 +456,10 @@
 | [`src/vr/ui-system/components/TextField.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/components/TextField.ts) | `TextField`, `TextFieldProperties` |
 | [`src/vr/ui-system/components/Toggle.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/components/Toggle.ts) | `Toggle`, `ToggleProperties` |
 | [`src/vr/ui-system/glyphFallback.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/glyphFallback.ts) | `applyGlyphFallback`, `GLYPH_FALLBACK_SOURCES` |
+| [`src/vr/ui-system/raycastUIKit.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/raycastUIKit.ts) | `bubbleScrollAwareDown`, `bubbleToScrollableAncestors`, `dispatchScrollAwareDown`, `intersectPanelMesh`, `intersectUIKitComponents`, `isPanelRootVisible`, `isScrollableContainer`, `isUIKitComponentVisible`, `isWorldVisible`, `resolveActionableHit`, `syntheticNativeEvent`, `syntheticPointerEvent`, `SyntheticPointerEvent` |
 | [`src/vr/ui-system/theme.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/theme.ts) | `DARK_THEME`, `getTheme`, `HIGH_CONTRAST_THEME`, `UITheme` |
 | [`src/vr/ui-system/tokens.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/tokens.ts) | `COLOR_TOKENS`, `contrastRatio`, `CSS_VARIABLES`, `cssHex`, `DEPTH_TOKENS`, `injectCssVariables`, `relativeLuminance`, `SPACING_TOKENS`, `SPATIAL_ZONES`, `toCssHex`, `TOKEN_SET_VERSION`, `TYPOGRAPHY_TOKENS` |
+| [`src/vr/ui-system/uikitScale.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui-system/uikitScale.ts) | `panelWorldScale`, `UIKIT_PIXEL_SIZE` |
 | [`src/vr/ui/AsymmetricDesktopCompanion.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/AsymmetricDesktopCompanion.ts) | `AsymmetricDesktopCompanion`, `AsymmetricDesktopCompanionOptions` |
 | [`src/vr/ui/CapabilityGuidePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/CapabilityGuidePanel.ts) | `CapabilityGuidePanel`, `CapabilityGuidePanelOptions` |
 | [`src/vr/ui/ChartPlanePanel.ts`](https://github.com/TsatsuAmable/nemosyne/blob/main/src/vr/ui/ChartPlanePanel.ts) | `ChartPlanePanel` |
