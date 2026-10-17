@@ -6,17 +6,16 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **6 October 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **17 October 2026**. [Open the full current status](Current-Status).
 
 ```text
 P1-TEC / FM0 finite evidence closure
   -> applicable grounded-evidence gates for each downstream claim
-owner review of RFC0012 minimum architecture + retained FM-DSE contracts
-  -> DSE0 schema/falsifiers -> DSE1 bounded grounded overview -> DSE2/DSE3
-  -> smallest complete investigation loop; DSE6 qualification starts at DSE1
-conditional later: DSE4 multi-dataset / DSE5 runtime intelligence -> remaining Full Moneta exits
-residual before FM8 completion: FM1/FM2 investigator-visible surface qualification + V4 direct-loop lineage capture
-remaining FM5: measured advisory value and target-device qualification
+ADR-0013 accepted minimum architecture; DSE1-DSE3 implementation landed
+  -> DSE6 real production/device/resource/human qualification remains open
+residual before FM8 completion: rendered FM1/FM2 surfaces + RFC0013 decision + human/device evidence
+FM5 value gate failed -> advisory design reassessment before renewed value qualification
+conditional only: DSE4 multi-dataset / DSE5 runtime intelligence
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
 then: P1-WP -> P1-WQ -> PT9/PT10
 ```
