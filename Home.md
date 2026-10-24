@@ -13,7 +13,7 @@ P1-TEC / FM0 finite evidence closure
   -> applicable grounded-evidence gates for each downstream claim
 ADR-0013 accepted minimum architecture; DSE1-DSE3 implementation landed
   -> DSE6 real production/device/resource/human qualification remains open
-residual before FM8 completion: rendered FM1/FM2 surfaces + RFC0013 decision + human/device evidence
+residual before FM8 completion: rendered FM1/FM2 journeys + human/device evidence
 FM5 value gate failed -> advisory design reassessment before renewed value qualification
 conditional only: DSE4 multi-dataset / DSE5 runtime intelligence
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
