@@ -15,7 +15,7 @@ Executable facts such as commands, dependency/tool versions, CI topology, covera
 
 ## Engineering governance
 
-- [`rfcs/0013-fm8-composition-evidence-binding.md`](FM8-Composition-Evidence-Binding-RFC) - accepted and implemented FM8 strict composition evidence binding (ADR 0014, PR #1056); independent SHADOW-0017 status verification remains.
+- [`rfcs/0013-fm8-composition-evidence-binding.md`](FM8-Composition-Evidence-Binding-RFC) - accepted and implemented FM8 strict composition evidence binding (ADR 0014, PR #1056); SHADOW-0017 original positional fallback independently verified fixed; broader FM8 qualification open.
 - [`rfcs/0012-minimum-nemosyne-architecture.md`](Minimum-Nemosyne-Architecture-RFC) - proposed minimum architecture and removal-first disposition register; start here for what to delete, merge, defer or externalize before implementing the dataset design.
 
 - [`../CONTRIBUTING.md`](Contributing) - contribution and verification workflow.
