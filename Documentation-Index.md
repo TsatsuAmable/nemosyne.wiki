@@ -9,11 +9,14 @@ Nemosyne keeps a small set of authoritative documents and a larger body of subor
 - [`Nemosyne_Definitive_Vision_and_Roadmap.md`](Vision-and-Roadmap) - canonical product, research, and architecture direction.
 - [`ROADMAP.md`](Current-Status) - canonical live implementation status, programme order, current authorized forward tranche, collision rules, and review findings.
 - [`../AGENTS.md`](Engineering-Agent-Contract) - canonical tool-neutral engineering/agent contract.
+- [`../CLAUDE.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/CLAUDE.md) and [`../GEMINI.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/GEMINI.md) - import-only compatibility entry points; edit `AGENTS.md` for shared project instructions.
 - [`ARCHITECTURE.md`](Architecture) - active technical reference, subordinate to the governing vision where migration remains incomplete.
 
 Executable facts such as commands, dependency/tool versions, CI topology, coverage thresholds, and package metadata are authoritative only in their executable configuration (`package.json`, workflows, test configs, toolchain files, and source). Documentation should link to those sources instead of copying values that can drift.
 
 ## Engineering governance
+
+- [`rfcs/0015-nemosyne-delivery-loop.md`](Nemosyne-Delivery-Control-Core-RFC) - Nemosyne-owned coordination, specification-development and model-routing contracts; bounded control-core implementation approved on 1 December 2026. Later execution/migration remain separate. The linked delivery-core plan excludes native launches and live OpenRig retirement.
 
 - [`rfcs/0013-fm8-composition-evidence-binding.md`](FM8-Composition-Evidence-Binding-RFC) - accepted and implemented FM8 strict composition evidence binding (ADR 0014, PR #1056); SHADOW-0017 original positional fallback independently verified fixed; broader FM8 qualification open.
 - [`rfcs/0012-minimum-nemosyne-architecture.md`](Minimum-Nemosyne-Architecture-RFC) - proposed minimum architecture and removal-first disposition register; start here for what to delete, merge, defer or externalize before implementing the dataset design.
@@ -92,6 +95,16 @@ The documentation lifecycle review of 21 September 2026 demoted `IMPLEMENTATION_
 - [`archive/README.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/archive/README.md) - archive index.
 - Historical roadmaps, completed sprint plans, superseded designs, audits, and point-in-time readiness reports belong under `archive/`.
 - The former root `TEST_READY.md`, `TEST_INFRA.md`, and `draco_viso.md` are archived because their counts, naming, or migration assumptions no longer describe the live project.
+
+## Working artifact roles
+
+Vision and AGENTS govern intent/constitution; accepted RFC/ADR and scoped work documents define behaviour; ROADMAP orders delivery; task custody remains operational; actual candidate-bound checks and attributable qualification establish evidence. The [delivery-core baseline](Nemosyne-Delivery-Core-Plan#baseline-and-execution-record--1-december-2026) maps these roles and explicit gaps for the approved first exemplar. The [local CLI reference](https://github.com/TsatsuAmable/nemosyne/blob/main/tools/delivery-loop/README.md) describes custody without creating another project-status authority.
+
+## Agent harness validation
+
+Nemosyne skills have one source under [`.agents/skills/`](https://github.com/TsatsuAmable/nemosyne/blob/main/.agents/skills). Follow the discovery and focused-loading instructions in `AGENTS.md`; runtimes that do not discover that path can read the files directly. Per-agent skill copies and a `.claude/skills` mirror are not part of this layout. Native skill command availability is a separate verification concern.
+
+The `harness:check` and `harness:test` scripts in [`package.json`](https://github.com/TsatsuAmable/nemosyne/blob/main/package.json) check import-only entry points, required local skill fields, duplicate identities, ordinary inline Markdown references and named npm commands in shared skills/memory. The checker reports contract size but does not impose a context budget. These are structural checks, not native skill discovery, a complete YAML/Markdown parser, skill-behaviour validation, security certification or product qualification. They do not replace `docs:check` or required CI.
 
 ## Documentation rules
 
