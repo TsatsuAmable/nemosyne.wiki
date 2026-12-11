@@ -2,7 +2,7 @@
 > Canonical source: [`docs/rfcs/0015-nemosyne-delivery-loop.md`](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/rfcs/0015-nemosyne-delivery-loop.md). Do not edit this wiki page directly.
 # RFC 0015 — Nemosyne-owned delivery loop
 
-**Status:** ACCEPTED FOR BOUNDED CONTROL CORE — project owner instructed implementation and a PR on 1 December 2026 after contract/design review. Native execution, numeric/model policy and live retirement remain unapproved later tranches.
+**Status:** ACCEPTED FOR BOUNDED CONTROL CORE AND FIXTURE RUNNER — project owner instructed core implementation on 1 December and fixture-runner rollout step 1 on 4 December 2026. Native execution, numeric/model policy and live retirement remain unapproved later tranches.
 
 **Context:** Replace OpenRig for Nemosyne delivery without transferring product direction to agents. This RFC is the versioned successor to the chat's HTML design draft; it does not claim implementation, qualification or launch approval.
 
@@ -144,10 +144,12 @@ Rollout: integrate the reviewed foundation; build/test custody and status; quali
 
 A local store adds migration/backup/recovery obligations but removes the need for an LLM to maintain task/status bookkeeping. Traceable specifications and routes reduce ambiguity while preserving independent acceptance. Upfront contracts and qualification cost effort; keep small changes proportionate and avoid duplicate status documents.
 
-No ADR is marked accepted by this proposal. Once durable choices are accepted, record the decision and its authority reference; track implementation and qualification separately. The first bounded implementation plan is [delivery core](Nemosyne-Delivery-Core-Plan).
+Accepted bounded decisions are recorded below; implementation and qualification remain separate from acceptance. The first bounded implementation plan is [delivery core](Nemosyne-Delivery-Core-Plan).
 
 ## Resulting bounded decision
 
 [ADR0015](Local-Delivery-Control-Core-ADR) records the accepted control-core architecture. Future runner/retirement decisions remain separate.
 
 **Prior art:** specification lifecycle informed by GitHub Spec Kit (`github2026speckit` in [references](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/research/references.bib)); pinned footprint evaluation is in the core plan. No upstream code incorporated or framework installed.
+
+[ADR0016](Foreground-Fixture-Runner-ADR) and the [runner plan](Foreground-Fixture-Runner-Plan) extend the closed core with fixture-only transitions and explicit schema migration. They do not authorise native agents, provider budgets or production delivery promotion.

@@ -62,6 +62,8 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [bounded-delivery-control-core-rfc](Nemosyne-Delivery-Control-Core-RFC)
 - [delivery-core-implementation-plan](Nemosyne-Delivery-Core-Plan)
 - [local-delivery-control-core-decision](Local-Delivery-Control-Core-ADR)
+- [foreground-fixture-runner-plan](Foreground-Fixture-Runner-Plan)
+- [foreground-fixture-runner-decision](Foreground-Fixture-Runner-ADR)
 
 ## Generated code reference
 

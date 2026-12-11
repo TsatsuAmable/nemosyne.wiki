@@ -16,6 +16,8 @@ Executable facts such as commands, dependency/tool versions, CI topology, covera
 
 ## Engineering governance
 
+- [Foreground fixture runner](Foreground-Fixture-Runner-Plan) / [ADR0016](Foreground-Fixture-Runner-ADR) — owner-approved rollout step 1: bundled test subprocesses, restart/cancellation and fixture-only evidence. Native adapters and live migration remain separate.
+
 - [`rfcs/0015-nemosyne-delivery-loop.md`](Nemosyne-Delivery-Control-Core-RFC) - Nemosyne-owned coordination, specification-development and model-routing contracts; bounded control-core implementation approved on 1 December 2026. Later execution/migration remain separate. The linked delivery-core plan excludes native launches and live OpenRig retirement.
 
 - [`rfcs/0013-fm8-composition-evidence-binding.md`](FM8-Composition-Evidence-Binding-RFC) - accepted and implemented FM8 strict composition evidence binding (ADR 0014, PR #1056); SHADOW-0017 original positional fallback independently verified fixed; broader FM8 qualification open.

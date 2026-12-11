@@ -40,3 +40,5 @@ Each ADR contains:
 - [ADR-0013: Minimum Nemosyne architecture and four-subsystem boundary](https://github.com/TsatsuAmable/nemosyne/blob/main/docs/architecture/decisions/0013-minimum-nemosyne-architecture.md) — consolidates the product into four core subsystems, adopts a direct deterministic compilation path, and retires/externalizes speculative resident machinery per RFC 0012.
 
 - [ADR-0015: Local delivery control core](Local-Delivery-Control-Core-ADR) — source-bound engineering custody, transactional state and non-executing route/context assessment.
+
+- [ADR-0016: Foreground fixture runner](Foreground-Fixture-Runner-ADR) — serial bundled fixture phases, explicit migration and conservative process-custody recovery; no production promotion.
