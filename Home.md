@@ -6,14 +6,14 @@ The source repository owns all canonical content. Wiki pages are rebuilt after r
 
 ## Live execution frontier
 
-Roadmap snapshot: **10 November 2026**. [Open the full current status](Current-Status).
+Roadmap snapshot: **26 December 2026**. [Open the full current status](Current-Status).
 
 ```text
 P1-TEC / FM0 finite evidence closure
   -> applicable grounded-evidence gates for each downstream claim
 ADR-0013 accepted minimum architecture; DSE1-DSE3 implementation landed
   -> DSE6 real production/device/resource/human qualification remains open
-FM1/FM2 Chromium journey landed (#1069); human/device evidence still required
+FM1/FM2 next within evidence work -> T01–T04 investigation integrity -> human/device qualification
 FM5 value gate failed -> advisory design reassessment before renewed value qualification
 conditional only: DSE4 multi-dataset / DSE5 runtime intelligence
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
@@ -57,6 +57,7 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [production-readiness-projection](Production-Readiness)
 - [statistical-methods](Statistical-Methods)
 - [study-index](Study)
+- [investigation-repair-plan](Nemosyne-Repair-Plan)
 - [full-moneta-completeness-audit](Full-Moneta-Completeness-Audit)
 - [dse0-preflight-removal-inventory](DSE0-Preflight-and-Removal-Inventory)
 - [bounded-delivery-control-core-rfc](Nemosyne-Delivery-Control-Core-RFC)
