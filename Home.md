@@ -13,7 +13,8 @@ P1-TEC / FM0 finite evidence closure
   -> applicable grounded-evidence gates for each downstream claim
 ADR-0013 accepted minimum architecture; DSE1-DSE3 implementation landed
   -> DSE6 real production/device/resource/human qualification remains open
-FM1/FM2 next within evidence work -> T01–T04 investigation integrity -> human/device qualification
+FM1/FM2 next -> T01–T04 investigation integrity -> MF01–MF04 semantic repairs
+  -> T05–T06 -> MF05–MF06 -> T07–T14 follow-ups. Human/device qualification remains open.
 FM5 value gate failed -> advisory design reassessment before renewed value qualification
 conditional only: DSE4 multi-dataset / DSE5 runtime intelligence
 parallel when disjoint: UXR4/5 physical qualification + QCA physical attribution/controlled probes
@@ -57,6 +58,8 @@ This sequence is projected directly from `docs/ROADMAP.md`; the wiki does not ma
 - [production-readiness-projection](Production-Readiness)
 - [statistical-methods](Statistical-Methods)
 - [study-index](Study)
+- [moneta-forma-design-review](Moneta-Forma-Design-Review)
+- [moneta-forma-repair-plan](Moneta-Forma-Repair-Plan)
 - [investigation-repair-plan](Nemosyne-Repair-Plan)
 - [full-moneta-completeness-audit](Full-Moneta-Completeness-Audit)
 - [dse0-preflight-removal-inventory](DSE0-Preflight-and-Removal-Inventory)
